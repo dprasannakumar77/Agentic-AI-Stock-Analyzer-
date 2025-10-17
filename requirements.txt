@@ -1,0 +1,6 @@
+fyers-apiv3
+yfinance
+ta-lib
+fuzzywuzzy
+python-levenshtein
+pandas
